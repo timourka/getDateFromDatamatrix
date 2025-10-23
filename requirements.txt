@@ -1,13 +1,7 @@
-# Основные зависимости для ноутбука
-numpy>=1.23
-matplotlib>=3.7
-pillow>=9.5
-opencv-python>=4.8
-
-# Генерация DataMatrix
-datamatrix>=0.4.2
-fastnumbers>=3.2.0  # ускоряет datamatrix
-
-# Декодирование DataMatrix и штрихкодов
-pyzbar>=0.1.8
-pylibdmtx>=0.1.10
+numpy
+opencv-python
+pillow
+pyzbar
+pylibdmtx
+pandas
+matplotlib
